@@ -28,6 +28,11 @@ int main() {
     cout << "Shuma eshte: " << shuma(num1, num2) << endl;
     cout << "Zbritja eshte: " << zbritja(num1, num2) << endl;
     cout << "Shumezimi eshte: " << shumezimi(num1, num2) << endl;
+    if (num2 != 0) {
+        cout << "Pjestimi eshte: " << num1 / num2 << endl;
+    } else {
+        cout << "Pjestimi me zero nuk lejohet!" << endl;
+    }
 
     return 0;
 }
