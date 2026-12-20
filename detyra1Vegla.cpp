@@ -23,6 +23,10 @@ double fuqia(double a, double b) {
     return pow(a, b);
 }
 
+double mesatarja(double a, double b) {
+    return (a + b) / 2;
+}
+
 int main() {
     double num1, num2;
 
@@ -50,6 +54,8 @@ int main() {
     } else {
         cout << "Mbetja me zero nuk lejohet!" << endl;
     }
+
+    cout << "Mesatarja eshte: " << mesatarja(num1, num2) << endl;
 
     return 0;
 }
